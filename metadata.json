@@ -1,0 +1,6 @@
+{
+  "name": "Vendhan Sports Academy",
+  "description": "Get Your Game On - Mobile-first kids and parents companion app for scheduling, event management, court booking, and student performance tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
